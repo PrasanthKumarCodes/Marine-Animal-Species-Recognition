@@ -1,0 +1,47 @@
+{
+    "train_losses": [
+        2.201874035552751,
+        1.9262095860320976,
+        1.819858469552667,
+        1.6203407454493146,
+        1.4819251969417855
+    ],
+    "val_losses": [
+        1.9126674840330904,
+        1.7824627497732841,
+        1.6138319164789818,
+        1.50437340286674,
+        1.444859046175692
+    ],
+    "train_accuracies": [
+        35.990413670938835,
+        45.14952589350839,
+        50.45326664582682,
+        56.4864020006252,
+        61.28998645410024
+    ],
+    "val_accuracies": [
+        45.16285853184249,
+        49.63539134662129,
+        56.052503646086535,
+        59.40690325717064,
+        62.372386971317454
+    ],
+    "learning_rates": [
+        0.001,
+        0.001,
+        0.0001,
+        0.0001,
+        0.0001
+    ],
+    "stage_names": [
+        "Stage 1 - RNN and Classifier Training",
+        "Stage 1 - RNN and Classifier Training",
+        "Stage 2 - ResNet Layer4 Fine-Tuning",
+        "Stage 2 - ResNet Layer4 Fine-Tuning",
+        "Stage 2 - ResNet Layer4 Fine-Tuning"
+    ],
+    "best_epoch": 5,
+    "best_val_accuracy": 62.372386971317454,
+    "training_time_minutes": 62.983124879995984
+}

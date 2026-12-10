@@ -1,0 +1,10 @@
+{
+    "model": "CNN-RNN",
+    "test_samples": 2057,
+    "test_accuracy": 62.32377248420029,
+    "weighted_precision": 0.6134716980043268,
+    "weighted_recall": 0.6232377248420029,
+    "weighted_f1_score": 0.6070008968345874,
+    "best_epoch": 5,
+    "best_validation_accuracy": 62.372386971317454
+}

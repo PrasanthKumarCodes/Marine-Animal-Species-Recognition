@@ -1,0 +1,10 @@
+{
+    "model": "CNN-LSTM",
+    "test_accuracy": 0.670393777345649,
+    "weighted_precision": 0.6626637375296925,
+    "weighted_recall": 0.670393777345649,
+    "weighted_f1_score": 0.6598647515759358,
+    "test_samples": 2057,
+    "best_validation_accuracy": 65.96985901798736,
+    "best_epoch": 5
+}

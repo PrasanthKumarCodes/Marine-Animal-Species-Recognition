@@ -1,0 +1,2058 @@
+Actual,Predicted,Correct
+Turtle_Tortoise,Turtle_Tortoise,True
+Eel,Sharks,False
+Seahorse,Squid,False
+Whale,Seal,False
+Corals,Corals,True
+Lobster,Lobster,True
+Sea Rays,Squid,False
+Seahorse,Turtle_Tortoise,False
+Seal,Seal,True
+Sea Urchins,Sea Urchins,True
+Lobster,Sea Urchins,False
+Seahorse,Shrimp,False
+Turtle_Tortoise,Crabs,False
+Squid,Nudibranchs,False
+Squid,Nudibranchs,False
+Clams,Clams,True
+Clams,Lobster,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Fish,Fish,True
+Seahorse,Octopus,False
+Penguin,Penguin,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Crabs,Crabs,True
+Squid,Seahorse,False
+Dolphin,Dolphin,True
+Sea Urchins,Sea Urchins,True
+Whale,Whale,True
+Dolphin,Dolphin,True
+Sharks,Sharks,True
+Otter,Otter,True
+Fish,Corals,False
+Corals,Corals,True
+Crabs,Crabs,True
+Dolphin,Whale,False
+Otter,Otter,True
+Fish,Eel,False
+Crabs,Squid,False
+Sea Rays,Corals,False
+Penguin,Penguin,True
+Eel,Lobster,False
+Sea Urchins,Sea Urchins,True
+Clams,Lobster,False
+Lobster,Lobster,True
+Squid,Squid,True
+Corals,Corals,True
+Penguin,Sea Rays,False
+Nudibranchs,Nudibranchs,True
+Dolphin,Dolphin,True
+Whale,Whale,True
+Penguin,Penguin,True
+Eel,Puffers,False
+Otter,Otter,True
+Starfish,Starfish,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Penguin,Penguin,True
+Jelly Fish,Jelly Fish,True
+Crabs,Crabs,True
+Jelly Fish,Jelly Fish,True
+Whale,Seal,False
+Whale,Sea Rays,False
+Sea Urchins,Sea Urchins,True
+Penguin,Penguin,True
+Fish,Eel,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Sea Urchins,Sea Urchins,True
+Starfish,Octopus,False
+Sharks,Dolphin,False
+Octopus,Turtle_Tortoise,False
+Seahorse,Seahorse,True
+Otter,Otter,True
+Penguin,Penguin,True
+Otter,Otter,True
+Octopus,Octopus,True
+Fish,Corals,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Octopus,Clams,False
+Shrimp,Puffers,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Corals,Clams,False
+Clams,Clams,True
+Jelly Fish,Jelly Fish,True
+Clams,Clams,True
+Penguin,Penguin,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Squid,Squid,True
+Penguin,Penguin,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Seal,Penguin,False
+Squid,Fish,False
+Crabs,Crabs,True
+Puffers,Puffers,True
+Eel,Eel,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Shrimp,Lobster,False
+Dolphin,Dolphin,True
+Lobster,Lobster,True
+Shrimp,Shrimp,True
+Dolphin,Dolphin,True
+Sea Urchins,Sea Urchins,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Lobster,Shrimp,False
+Fish,Eel,False
+Dolphin,Dolphin,True
+Shrimp,Starfish,False
+Sea Urchins,Sea Urchins,True
+Fish,Squid,False
+Lobster,Lobster,True
+Dolphin,Dolphin,True
+Dolphin,Dolphin,True
+Whale,Whale,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sea Rays,Sea Rays,True
+Sea Rays,Fish,False
+Sea Urchins,Sea Urchins,True
+Lobster,Shrimp,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sea Rays,Puffers,False
+Puffers,Puffers,True
+Dolphin,Dolphin,True
+Seal,Dolphin,False
+Corals,Corals,True
+Sea Urchins,Sea Urchins,True
+Clams,Squid,False
+Shrimp,Lobster,False
+Penguin,Penguin,True
+Penguin,Squid,False
+Shrimp,Clams,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Crabs,Crabs,True
+Clams,Clams,True
+Jelly Fish,Jelly Fish,True
+Eel,Eel,True
+Penguin,Penguin,True
+Eel,Eel,True
+Seahorse,Octopus,False
+Seal,Dolphin,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Crabs,Crabs,True
+Seahorse,Shrimp,False
+Sharks,Sea Rays,False
+Dolphin,Dolphin,True
+Otter,Otter,True
+Corals,Eel,False
+Sharks,Penguin,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Nudibranchs,Seahorse,False
+Whale,Dolphin,False
+Penguin,Penguin,True
+Seahorse,Seahorse,True
+Jelly Fish,Jelly Fish,True
+Lobster,Lobster,True
+Shrimp,Shrimp,True
+Penguin,Penguin,True
+Starfish,Starfish,True
+Corals,Corals,True
+Seahorse,Seahorse,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sharks,Sharks,True
+Eel,Lobster,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Dolphin,Dolphin,True
+Puffers,Puffers,True
+Nudibranchs,Nudibranchs,True
+Puffers,Puffers,True
+Starfish,Octopus,False
+Otter,Otter,True
+Sharks,Dolphin,False
+Octopus,Clams,False
+Otter,Otter,True
+Nudibranchs,Nudibranchs,True
+Corals,Corals,True
+Eel,Eel,True
+Jelly Fish,Jelly Fish,True
+Starfish,Starfish,True
+Squid,Nudibranchs,False
+Puffers,Nudibranchs,False
+Dolphin,Dolphin,True
+Fish,Sea Rays,False
+Eel,Nudibranchs,False
+Sea Rays,Fish,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Shrimp,Lobster,False
+Crabs,Crabs,True
+Shrimp,Shrimp,True
+Fish,Sea Rays,False
+Seahorse,Turtle_Tortoise,False
+Clams,Clams,True
+Jelly Fish,Jelly Fish,True
+Starfish,Starfish,True
+Seahorse,Lobster,False
+Dolphin,Dolphin,True
+Fish,Squid,False
+Dolphin,Dolphin,True
+Sea Rays,Sea Rays,True
+Shrimp,Lobster,False
+Jelly Fish,Jelly Fish,True
+Jelly Fish,Jelly Fish,True
+Eel,Puffers,False
+Squid,Nudibranchs,False
+Seal,Seal,True
+Otter,Otter,True
+Seal,Seal,True
+Penguin,Whale,False
+Clams,Clams,True
+Dolphin,Dolphin,True
+Fish,Fish,True
+Starfish,Starfish,True
+Octopus,Seahorse,False
+Crabs,Crabs,True
+Shrimp,Nudibranchs,False
+Corals,Corals,True
+Sharks,Sharks,True
+Nudibranchs,Shrimp,False
+Nudibranchs,Nudibranchs,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Otter,Otter,True
+Lobster,Lobster,True
+Sea Urchins,Sea Urchins,True
+Shrimp,Puffers,False
+Eel,Eel,True
+Eel,Eel,True
+Seahorse,Turtle_Tortoise,False
+Nudibranchs,Nudibranchs,True
+Sharks,Corals,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Nudibranchs,Nudibranchs,True
+Seal,Seal,True
+Starfish,Starfish,True
+Seahorse,Seahorse,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Octopus,Octopus,True
+Dolphin,Dolphin,True
+Sea Rays,Sea Rays,True
+Nudibranchs,Nudibranchs,True
+Lobster,Lobster,True
+Whale,Whale,True
+Fish,Puffers,False
+Sea Urchins,Sea Urchins,True
+Clams,Jelly Fish,False
+Fish,Puffers,False
+Starfish,Starfish,True
+Shrimp,Lobster,False
+Penguin,Penguin,True
+Sea Rays,Sea Rays,True
+Eel,Clams,False
+Dolphin,Dolphin,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Corals,Corals,True
+Dolphin,Dolphin,True
+Otter,Otter,True
+Octopus,Lobster,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Nudibranchs,Jelly Fish,False
+Nudibranchs,Nudibranchs,True
+Octopus,Nudibranchs,False
+Squid,Squid,True
+Seal,Seal,True
+Puffers,Eel,False
+Corals,Clams,False
+Crabs,Crabs,True
+Whale,Whale,True
+Dolphin,Dolphin,True
+Puffers,Puffers,True
+Otter,Otter,True
+Fish,Squid,False
+Starfish,Starfish,True
+Whale,Whale,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Otter,Otter,True
+Dolphin,Dolphin,True
+Dolphin,Dolphin,True
+Starfish,Starfish,True
+Squid,Fish,False
+Sea Urchins,Sea Urchins,True
+Sea Urchins,Sea Urchins,True
+Puffers,Puffers,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Starfish,Starfish,True
+Puffers,Puffers,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Eel,Turtle_Tortoise,False
+Squid,Fish,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Whale,Whale,True
+Sea Urchins,Clams,False
+Sea Urchins,Sea Urchins,True
+Otter,Otter,True
+Corals,Corals,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Puffers,Lobster,False
+Dolphin,Whale,False
+Lobster,Eel,False
+Sharks,Eel,False
+Penguin,Penguin,True
+Fish,Puffers,False
+Otter,Otter,True
+Octopus,Octopus,True
+Jelly Fish,Jelly Fish,True
+Shrimp,Shrimp,True
+Clams,Jelly Fish,False
+Otter,Otter,True
+Octopus,Eel,False
+Whale,Whale,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Whale,Whale,True
+Starfish,Starfish,True
+Sea Rays,Fish,False
+Otter,Otter,True
+Turtle_Tortoise,Seal,False
+Seal,Seal,True
+Fish,Corals,False
+Shrimp,Lobster,False
+Seahorse,Seahorse,True
+Octopus,Octopus,True
+Puffers,Puffers,True
+Otter,Otter,True
+Penguin,Dolphin,False
+Dolphin,Dolphin,True
+Seahorse,Seahorse,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Octopus,Octopus,True
+Sea Rays,Sharks,False
+Octopus,Puffers,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Jelly Fish,Jelly Fish,True
+Whale,Whale,True
+Sea Urchins,Sea Urchins,True
+Turtle_Tortoise,Otter,False
+Sea Rays,Dolphin,False
+Whale,Seal,False
+Whale,Dolphin,False
+Squid,Eel,False
+Clams,Clams,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Corals,Corals,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Jelly Fish,Jelly Fish,True
+Dolphin,Dolphin,True
+Seahorse,Seahorse,True
+Puffers,Puffers,True
+Whale,Whale,True
+Puffers,Puffers,True
+Starfish,Starfish,True
+Corals,Corals,True
+Sharks,Sharks,True
+Shrimp,Shrimp,True
+Otter,Otter,True
+Sharks,Sharks,True
+Puffers,Puffers,True
+Sea Urchins,Sea Urchins,True
+Sharks,Sea Rays,False
+Puffers,Puffers,True
+Eel,Corals,False
+Sharks,Sea Rays,False
+Sharks,Sea Rays,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Shrimp,Shrimp,True
+Sea Urchins,Sea Urchins,True
+Fish,Puffers,False
+Clams,Clams,True
+Seahorse,Octopus,False
+Squid,Squid,True
+Crabs,Crabs,True
+Shrimp,Nudibranchs,False
+Nudibranchs,Nudibranchs,True
+Shrimp,Lobster,False
+Shrimp,Shrimp,True
+Seal,Dolphin,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Fish,Fish,True
+Jelly Fish,Jelly Fish,True
+Corals,Puffers,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Jelly Fish,Jelly Fish,True
+Squid,Squid,True
+Dolphin,Dolphin,True
+Lobster,Lobster,True
+Sea Urchins,Sea Urchins,True
+Sea Urchins,Sea Urchins,True
+Starfish,Starfish,True
+Dolphin,Whale,False
+Starfish,Starfish,True
+Sea Rays,Fish,False
+Lobster,Lobster,True
+Seahorse,Shrimp,False
+Sea Urchins,Sea Urchins,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sharks,Sharks,True
+Nudibranchs,Jelly Fish,False
+Dolphin,Whale,False
+Jelly Fish,Jelly Fish,True
+Jelly Fish,Jelly Fish,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Nudibranchs,Shrimp,False
+Fish,Corals,False
+Dolphin,Dolphin,True
+Nudibranchs,Nudibranchs,True
+Squid,Squid,True
+Squid,Squid,True
+Puffers,Squid,False
+Starfish,Starfish,True
+Nudibranchs,Nudibranchs,True
+Turtle_Tortoise,Sea Rays,False
+Sharks,Sharks,True
+Penguin,Penguin,True
+Sea Urchins,Sea Urchins,True
+Turtle_Tortoise,Seal,False
+Penguin,Penguin,True
+Sea Urchins,Sea Urchins,True
+Starfish,Starfish,True
+Eel,Lobster,False
+Nudibranchs,Nudibranchs,True
+Fish,Fish,True
+Squid,Squid,True
+Otter,Otter,True
+Octopus,Puffers,False
+Seahorse,Crabs,False
+Corals,Fish,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Shrimp,Shrimp,True
+Eel,Clams,False
+Sea Urchins,Sea Urchins,True
+Penguin,Seal,False
+Shrimp,Shrimp,True
+Squid,Squid,True
+Octopus,Octopus,True
+Nudibranchs,Nudibranchs,True
+Lobster,Lobster,True
+Crabs,Crabs,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Eel,Puffers,False
+Puffers,Eel,False
+Lobster,Clams,False
+Crabs,Crabs,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Puffers,Puffers,True
+Dolphin,Dolphin,True
+Otter,Otter,True
+Squid,Eel,False
+Jelly Fish,Jelly Fish,True
+Octopus,Otter,False
+Sharks,Sharks,True
+Puffers,Puffers,True
+Sea Urchins,Sea Urchins,True
+Crabs,Crabs,True
+Fish,Puffers,False
+Whale,Whale,True
+Eel,Puffers,False
+Lobster,Lobster,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Seahorse,Seahorse,True
+Turtle_Tortoise,Squid,False
+Puffers,Seal,False
+Nudibranchs,Nudibranchs,True
+Eel,Clams,False
+Otter,Otter,True
+Clams,Lobster,False
+Lobster,Lobster,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Seahorse,Octopus,False
+Crabs,Crabs,True
+Turtle_Tortoise,Sea Urchins,False
+Whale,Seal,False
+Clams,Clams,True
+Starfish,Starfish,True
+Corals,Lobster,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Otter,Otter,True
+Whale,Seal,False
+Sea Urchins,Sea Urchins,True
+Seahorse,Seahorse,True
+Fish,Nudibranchs,False
+Sharks,Sharks,True
+Seahorse,Puffers,False
+Dolphin,Dolphin,True
+Lobster,Lobster,True
+Corals,Clams,False
+Jelly Fish,Jelly Fish,True
+Corals,Clams,False
+Squid,Squid,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Clams,Clams,True
+Clams,Octopus,False
+Jelly Fish,Jelly Fish,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Starfish,Starfish,True
+Whale,Whale,True
+Sharks,Dolphin,False
+Sea Rays,Sharks,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Lobster,Lobster,True
+Jelly Fish,Jelly Fish,True
+Jelly Fish,Jelly Fish,True
+Lobster,Lobster,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Octopus,Puffers,False
+Sea Rays,Whale,False
+Eel,Octopus,False
+Sharks,Dolphin,False
+Whale,Whale,True
+Dolphin,Dolphin,True
+Dolphin,Dolphin,True
+Dolphin,Dolphin,True
+Penguin,Penguin,True
+Shrimp,Shrimp,True
+Octopus,Corals,False
+Starfish,Starfish,True
+Octopus,Clams,False
+Sea Rays,Puffers,False
+Seal,Seal,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Whale,Dolphin,False
+Seahorse,Seahorse,True
+Shrimp,Lobster,False
+Crabs,Crabs,True
+Sea Rays,Sharks,False
+Eel,Puffers,False
+Octopus,Nudibranchs,False
+Fish,Seahorse,False
+Sea Urchins,Sea Urchins,True
+Puffers,Puffers,True
+Fish,Corals,False
+Fish,Puffers,False
+Squid,Squid,True
+Shrimp,Corals,False
+Octopus,Octopus,True
+Seahorse,Turtle_Tortoise,False
+Clams,Clams,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Dolphin,Dolphin,True
+Nudibranchs,Squid,False
+Corals,Corals,True
+Jelly Fish,Jelly Fish,True
+Sea Urchins,Sea Urchins,True
+Octopus,Starfish,False
+Dolphin,Penguin,False
+Jelly Fish,Jelly Fish,True
+Crabs,Crabs,True
+Jelly Fish,Whale,False
+Eel,Eel,True
+Eel,Clams,False
+Crabs,Crabs,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Crabs,Crabs,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sea Urchins,Sea Urchins,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Starfish,Starfish,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Jelly Fish,Jelly Fish,True
+Dolphin,Dolphin,True
+Dolphin,Dolphin,True
+Squid,Squid,True
+Sharks,Penguin,False
+Octopus,Seahorse,False
+Whale,Dolphin,False
+Squid,Squid,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Octopus,Corals,False
+Octopus,Octopus,True
+Seal,Seal,True
+Crabs,Crabs,True
+Penguin,Dolphin,False
+Fish,Fish,True
+Shrimp,Shrimp,True
+Squid,Seal,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sea Urchins,Sea Urchins,True
+Whale,Penguin,False
+Starfish,Starfish,True
+Nudibranchs,Shrimp,False
+Dolphin,Dolphin,True
+Corals,Corals,True
+Sharks,Sea Rays,False
+Penguin,Dolphin,False
+Jelly Fish,Jelly Fish,True
+Nudibranchs,Shrimp,False
+Sea Urchins,Sea Urchins,True
+Penguin,Penguin,True
+Fish,Puffers,False
+Corals,Lobster,False
+Whale,Squid,False
+Seahorse,Seahorse,True
+Turtle_Tortoise,Lobster,False
+Fish,Eel,False
+Starfish,Starfish,True
+Sea Urchins,Sea Urchins,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Shrimp,Shrimp,True
+Lobster,Octopus,False
+Clams,Clams,True
+Clams,Octopus,False
+Penguin,Sea Rays,False
+Puffers,Corals,False
+Jelly Fish,Jelly Fish,True
+Seal,Seal,True
+Shrimp,Shrimp,True
+Puffers,Puffers,True
+Corals,Corals,True
+Whale,Whale,True
+Eel,Clams,False
+Nudibranchs,Nudibranchs,True
+Eel,Octopus,False
+Fish,Eel,False
+Dolphin,Dolphin,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Nudibranchs,Nudibranchs,True
+Clams,Clams,True
+Starfish,Starfish,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Jelly Fish,Jelly Fish,True
+Whale,Whale,True
+Starfish,Starfish,True
+Fish,Seal,False
+Clams,Octopus,False
+Nudibranchs,Nudibranchs,True
+Nudibranchs,Nudibranchs,True
+Seahorse,Seahorse,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sea Rays,Eel,False
+Clams,Octopus,False
+Crabs,Crabs,True
+Puffers,Eel,False
+Sea Urchins,Sea Urchins,True
+Sharks,Sea Rays,False
+Eel,Octopus,False
+Dolphin,Dolphin,True
+Clams,Clams,True
+Corals,Corals,True
+Shrimp,Clams,False
+Starfish,Starfish,True
+Octopus,Octopus,True
+Nudibranchs,Fish,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Squid,Squid,True
+Clams,Lobster,False
+Whale,Penguin,False
+Dolphin,Dolphin,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Penguin,Penguin,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Starfish,Starfish,True
+Eel,Eel,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Nudibranchs,Nudibranchs,True
+Penguin,Dolphin,False
+Whale,Whale,True
+Sharks,Dolphin,False
+Jelly Fish,Jelly Fish,True
+Whale,Dolphin,False
+Shrimp,Shrimp,True
+Corals,Corals,True
+Seal,Seal,True
+Eel,Octopus,False
+Seal,Whale,False
+Otter,Otter,True
+Jelly Fish,Jelly Fish,True
+Sea Rays,Fish,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Dolphin,Dolphin,True
+Puffers,Puffers,True
+Sea Rays,Sharks,False
+Puffers,Puffers,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Nudibranchs,Squid,False
+Sea Rays,Eel,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Whale,Whale,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Crabs,Crabs,True
+Sea Urchins,Sea Urchins,True
+Starfish,Starfish,True
+Starfish,Starfish,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Crabs,Crabs,True
+Octopus,Eel,False
+Sea Urchins,Sea Urchins,True
+Crabs,Crabs,True
+Seal,Seal,True
+Clams,Clams,True
+Lobster,Lobster,True
+Octopus,Eel,False
+Penguin,Penguin,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Crabs,Crabs,True
+Seahorse,Turtle_Tortoise,False
+Sea Urchins,Sea Urchins,True
+Sharks,Penguin,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Nudibranchs,Nudibranchs,True
+Nudibranchs,Nudibranchs,True
+Lobster,Lobster,True
+Clams,Eel,False
+Jelly Fish,Jelly Fish,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Otter,Otter,True
+Jelly Fish,Jelly Fish,True
+Sharks,Jelly Fish,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Whale,Whale,True
+Puffers,Puffers,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Dolphin,Dolphin,True
+Clams,Corals,False
+Eel,Sea Rays,False
+Penguin,Sharks,False
+Seal,Seal,True
+Seahorse,Octopus,False
+Shrimp,Shrimp,True
+Octopus,Seahorse,False
+Eel,Nudibranchs,False
+Lobster,Lobster,True
+Octopus,Clams,False
+Eel,Eel,True
+Lobster,Lobster,True
+Otter,Otter,True
+Penguin,Dolphin,False
+Shrimp,Lobster,False
+Crabs,Crabs,True
+Corals,Corals,True
+Jelly Fish,Seal,False
+Seal,Seal,True
+Jelly Fish,Jelly Fish,True
+Crabs,Crabs,True
+Sharks,Sharks,True
+Penguin,Penguin,True
+Corals,Corals,True
+Seahorse,Seahorse,True
+Jelly Fish,Jelly Fish,True
+Sea Rays,Whale,False
+Eel,Eel,True
+Lobster,Lobster,True
+Whale,Whale,True
+Otter,Otter,True
+Fish,Corals,False
+Starfish,Starfish,True
+Corals,Shrimp,False
+Dolphin,Dolphin,True
+Sea Urchins,Sea Urchins,True
+Seal,Dolphin,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Otter,Otter,True
+Eel,Puffers,False
+Dolphin,Dolphin,True
+Puffers,Puffers,True
+Jelly Fish,Jelly Fish,True
+Dolphin,Dolphin,True
+Eel,Nudibranchs,False
+Lobster,Lobster,True
+Dolphin,Dolphin,True
+Otter,Otter,True
+Puffers,Puffers,True
+Sea Rays,Sharks,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Seal,Seal,True
+Lobster,Lobster,True
+Octopus,Lobster,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sharks,Sharks,True
+Penguin,Penguin,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sea Rays,Penguin,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Sharks,Eel,False
+Fish,Sharks,False
+Clams,Clams,True
+Puffers,Puffers,True
+Clams,Clams,True
+Jelly Fish,Jelly Fish,True
+Seahorse,Seahorse,True
+Shrimp,Crabs,False
+Penguin,Penguin,True
+Sea Rays,Whale,False
+Sea Rays,Fish,False
+Eel,Sea Rays,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Clams,Clams,True
+Octopus,Turtle_Tortoise,False
+Seahorse,Seahorse,True
+Nudibranchs,Eel,False
+Eel,Puffers,False
+Lobster,Lobster,True
+Crabs,Crabs,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Puffers,Eel,False
+Seahorse,Seahorse,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Jelly Fish,Jelly Fish,True
+Penguin,Seal,False
+Octopus,Corals,False
+Otter,Otter,True
+Dolphin,Dolphin,True
+Crabs,Crabs,True
+Dolphin,Dolphin,True
+Crabs,Crabs,True
+Clams,Clams,True
+Crabs,Crabs,True
+Squid,Corals,False
+Puffers,Puffers,True
+Sea Urchins,Sea Urchins,True
+Otter,Otter,True
+Seahorse,Seahorse,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sea Urchins,Sea Urchins,True
+Lobster,Lobster,True
+Seahorse,Octopus,False
+Sea Rays,Sea Rays,True
+Whale,Sea Rays,False
+Dolphin,Dolphin,True
+Squid,Nudibranchs,False
+Shrimp,Shrimp,True
+Sea Rays,Clams,False
+Whale,Dolphin,False
+Octopus,Seahorse,False
+Dolphin,Dolphin,True
+Whale,Whale,True
+Crabs,Crabs,True
+Eel,Eel,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Clams,Corals,False
+Puffers,Puffers,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Otter,Otter,True
+Octopus,Lobster,False
+Puffers,Puffers,True
+Octopus,Turtle_Tortoise,False
+Corals,Clams,False
+Octopus,Clams,False
+Seahorse,Seahorse,True
+Sharks,Sharks,True
+Seal,Seal,True
+Dolphin,Whale,False
+Dolphin,Dolphin,True
+Nudibranchs,Nudibranchs,True
+Crabs,Crabs,True
+Clams,Corals,False
+Sea Rays,Sea Rays,True
+Jelly Fish,Jelly Fish,True
+Octopus,Eel,False
+Starfish,Starfish,True
+Seal,Seal,True
+Crabs,Crabs,True
+Crabs,Crabs,True
+Crabs,Crabs,True
+Crabs,Crabs,True
+Corals,Lobster,False
+Sea Rays,Corals,False
+Fish,Clams,False
+Otter,Otter,True
+Penguin,Penguin,True
+Lobster,Lobster,True
+Starfish,Starfish,True
+Jelly Fish,Jelly Fish,True
+Corals,Clams,False
+Nudibranchs,Fish,False
+Lobster,Lobster,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Nudibranchs,Nudibranchs,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Octopus,Octopus,True
+Puffers,Fish,False
+Sea Urchins,Sea Urchins,True
+Sea Rays,Sea Rays,True
+Lobster,Lobster,True
+Seal,Dolphin,False
+Dolphin,Dolphin,True
+Crabs,Crabs,True
+Dolphin,Dolphin,True
+Puffers,Puffers,True
+Fish,Puffers,False
+Jelly Fish,Jelly Fish,True
+Squid,Starfish,False
+Penguin,Whale,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Shrimp,Seahorse,False
+Puffers,Puffers,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Nudibranchs,Shrimp,False
+Puffers,Puffers,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Clams,Puffers,False
+Sea Urchins,Sea Urchins,True
+Puffers,Eel,False
+Jelly Fish,Jelly Fish,True
+Puffers,Eel,False
+Corals,Nudibranchs,False
+Sea Rays,Squid,False
+Shrimp,Shrimp,True
+Dolphin,Dolphin,True
+Puffers,Eel,False
+Sharks,Whale,False
+Starfish,Starfish,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Squid,Squid,True
+Clams,Clams,True
+Seahorse,Seahorse,True
+Octopus,Clams,False
+Clams,Clams,True
+Eel,Octopus,False
+Clams,Clams,True
+Seahorse,Octopus,False
+Clams,Turtle_Tortoise,False
+Seal,Seal,True
+Starfish,Starfish,True
+Nudibranchs,Eel,False
+Corals,Corals,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Otter,Otter,True
+Squid,Seal,False
+Dolphin,Dolphin,True
+Clams,Octopus,False
+Puffers,Eel,False
+Eel,Puffers,False
+Puffers,Eel,False
+Fish,Fish,True
+Eel,Puffers,False
+Octopus,Lobster,False
+Penguin,Dolphin,False
+Corals,Corals,True
+Sharks,Sea Rays,False
+Nudibranchs,Shrimp,False
+Dolphin,Dolphin,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Puffers,Puffers,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sea Urchins,Sea Urchins,True
+Shrimp,Shrimp,True
+Corals,Clams,False
+Otter,Otter,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Clams,Clams,True
+Lobster,Clams,False
+Fish,Sharks,False
+Sharks,Sharks,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Seahorse,Seahorse,True
+Otter,Otter,True
+Nudibranchs,Eel,False
+Sea Urchins,Sea Urchins,True
+Nudibranchs,Shrimp,False
+Puffers,Puffers,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Fish,Dolphin,False
+Whale,Whale,True
+Fish,Nudibranchs,False
+Sharks,Whale,False
+Clams,Clams,True
+Seahorse,Clams,False
+Crabs,Crabs,True
+Fish,Lobster,False
+Puffers,Puffers,True
+Nudibranchs,Nudibranchs,True
+Dolphin,Dolphin,True
+Lobster,Lobster,True
+Lobster,Lobster,True
+Seal,Seal,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Whale,Sea Rays,False
+Starfish,Starfish,True
+Puffers,Turtle_Tortoise,False
+Seal,Dolphin,False
+Fish,Squid,False
+Sea Urchins,Sea Urchins,True
+Squid,Squid,True
+Dolphin,Dolphin,True
+Lobster,Lobster,True
+Sharks,Sharks,True
+Octopus,Penguin,False
+Sharks,Sharks,True
+Dolphin,Dolphin,True
+Corals,Corals,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Lobster,Lobster,True
+Whale,Penguin,False
+Squid,Sea Rays,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Corals,Lobster,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Seal,Seal,True
+Seal,Seal,True
+Eel,Eel,True
+Starfish,Starfish,True
+Starfish,Starfish,True
+Squid,Squid,True
+Octopus,Starfish,False
+Octopus,Clams,False
+Otter,Otter,True
+Squid,Squid,True
+Penguin,Sea Rays,False
+Starfish,Starfish,True
+Sea Rays,Whale,False
+Shrimp,Shrimp,True
+Sharks,Sharks,True
+Jelly Fish,Jelly Fish,True
+Whale,Whale,True
+Sea Urchins,Sea Urchins,True
+Puffers,Starfish,False
+Corals,Puffers,False
+Whale,Whale,True
+Whale,Dolphin,False
+Seahorse,Seahorse,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Puffers,False
+Sharks,Sea Rays,False
+Jelly Fish,Jelly Fish,True
+Lobster,Lobster,True
+Jelly Fish,Jelly Fish,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Starfish,Starfish,True
+Whale,Dolphin,False
+Sea Rays,Penguin,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Whale,Sharks,False
+Jelly Fish,Jelly Fish,True
+Corals,Clams,False
+Puffers,Puffers,True
+Sharks,Dolphin,False
+Jelly Fish,Jelly Fish,True
+Whale,Whale,True
+Crabs,Crabs,True
+Starfish,Starfish,True
+Jelly Fish,Jelly Fish,True
+Fish,Lobster,False
+Lobster,Crabs,False
+Octopus,Clams,False
+Eel,Eel,True
+Lobster,Lobster,True
+Jelly Fish,Jelly Fish,True
+Corals,Corals,True
+Puffers,Puffers,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Whale,Dolphin,False
+Crabs,Crabs,True
+Jelly Fish,Jelly Fish,True
+Seal,Otter,False
+Dolphin,Dolphin,True
+Dolphin,Squid,False
+Turtle_Tortoise,Seal,False
+Octopus,Lobster,False
+Shrimp,Shrimp,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Jelly Fish,Jelly Fish,True
+Jelly Fish,Jelly Fish,True
+Sea Urchins,Sea Urchins,True
+Dolphin,Dolphin,True
+Squid,Squid,True
+Corals,Corals,True
+Nudibranchs,Nudibranchs,True
+Penguin,Penguin,True
+Otter,Otter,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Dolphin,Dolphin,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sharks,Eel,False
+Squid,Squid,True
+Sharks,Dolphin,False
+Jelly Fish,Jelly Fish,True
+Nudibranchs,Lobster,False
+Lobster,Lobster,True
+Seahorse,Seahorse,True
+Sharks,Dolphin,False
+Clams,Clams,True
+Penguin,Penguin,True
+Nudibranchs,Shrimp,False
+Dolphin,Dolphin,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Squid,Nudibranchs,False
+Corals,Corals,True
+Sea Rays,Squid,False
+Octopus,Seal,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Otter,Otter,True
+Fish,Eel,False
+Sharks,Penguin,False
+Squid,Whale,False
+Shrimp,Shrimp,True
+Jelly Fish,Jelly Fish,True
+Octopus,Corals,False
+Eel,Puffers,False
+Otter,Otter,True
+Sea Rays,Fish,False
+Dolphin,Dolphin,True
+Puffers,Puffers,True
+Otter,Otter,True
+Lobster,Lobster,True
+Sea Urchins,Sea Urchins,True
+Puffers,Sharks,False
+Lobster,Lobster,True
+Octopus,Eel,False
+Crabs,Crabs,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Squid,Eel,False
+Octopus,Clams,False
+Octopus,Shrimp,False
+Fish,Puffers,False
+Dolphin,Whale,False
+Corals,Fish,False
+Starfish,Starfish,True
+Nudibranchs,Eel,False
+Seahorse,Seahorse,True
+Otter,Otter,True
+Jelly Fish,Turtle_Tortoise,False
+Whale,Whale,True
+Penguin,Dolphin,False
+Whale,Whale,True
+Whale,Dolphin,False
+Seal,Seal,True
+Sharks,Sea Rays,False
+Corals,Clams,False
+Sharks,Sharks,True
+Puffers,Puffers,True
+Corals,Clams,False
+Squid,Fish,False
+Sharks,Dolphin,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Squid,Penguin,False
+Seal,Seal,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sea Urchins,Sea Urchins,True
+Jelly Fish,Jelly Fish,True
+Starfish,Starfish,True
+Otter,Otter,True
+Seahorse,Seahorse,True
+Crabs,Crabs,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Nudibranchs,Nudibranchs,True
+Lobster,Lobster,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Crabs,Crabs,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Eel,Eel,True
+Octopus,Lobster,False
+Corals,Corals,True
+Octopus,Octopus,True
+Sharks,Seal,False
+Sharks,Dolphin,False
+Octopus,Shrimp,False
+Seal,Seal,True
+Nudibranchs,Puffers,False
+Lobster,Lobster,True
+Jelly Fish,Jelly Fish,True
+Sea Rays,Sharks,False
+Eel,Puffers,False
+Turtle_Tortoise,Squid,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Clams,Octopus,False
+Squid,Penguin,False
+Fish,Puffers,False
+Crabs,Lobster,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Jelly Fish,Dolphin,False
+Squid,Puffers,False
+Nudibranchs,Nudibranchs,True
+Penguin,Penguin,True
+Penguin,Whale,False
+Sharks,Sea Rays,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Shrimp,Lobster,False
+Corals,Corals,True
+Lobster,Lobster,True
+Sharks,Dolphin,False
+Jelly Fish,Jelly Fish,True
+Crabs,Crabs,True
+Seal,Seal,True
+Lobster,Shrimp,False
+Seahorse,Seahorse,True
+Seal,Seal,True
+Jelly Fish,Jelly Fish,True
+Nudibranchs,Nudibranchs,True
+Clams,Clams,True
+Clams,Octopus,False
+Sea Urchins,Sea Urchins,True
+Squid,Squid,True
+Seahorse,Seahorse,True
+Seal,Seal,True
+Lobster,Lobster,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Shrimp,Clams,False
+Seahorse,Seahorse,True
+Sea Rays,Whale,False
+Shrimp,Jelly Fish,False
+Whale,Penguin,False
+Sharks,Sharks,True
+Starfish,Starfish,True
+Puffers,Puffers,True
+Squid,Puffers,False
+Whale,Penguin,False
+Clams,Octopus,False
+Jelly Fish,Jelly Fish,True
+Jelly Fish,Jelly Fish,True
+Lobster,Lobster,True
+Crabs,Crabs,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Eel,Puffers,False
+Jelly Fish,Turtle_Tortoise,False
+Sharks,Puffers,False
+Sea Urchins,Sea Urchins,True
+Octopus,Turtle_Tortoise,False
+Jelly Fish,Jelly Fish,True
+Seahorse,Seahorse,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sharks,Sea Rays,False
+Crabs,Crabs,True
+Nudibranchs,Seahorse,False
+Jelly Fish,Jelly Fish,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Shrimp,Shrimp,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sea Urchins,Sea Urchins,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Clams,Sea Rays,False
+Puffers,Puffers,True
+Eel,Puffers,False
+Fish,Sea Rays,False
+Seahorse,Nudibranchs,False
+Sea Rays,Sharks,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Whale,Sea Rays,False
+Crabs,Crabs,True
+Seal,Seal,True
+Sea Rays,Sea Rays,True
+Jelly Fish,Jelly Fish,True
+Nudibranchs,Nudibranchs,True
+Fish,Fish,True
+Corals,Sea Urchins,False
+Starfish,Starfish,True
+Octopus,Puffers,False
+Sea Urchins,Sea Urchins,True
+Lobster,Octopus,False
+Squid,Eel,False
+Sea Rays,Squid,False
+Sharks,Sea Rays,False
+Fish,Eel,False
+Starfish,Starfish,True
+Clams,Clams,True
+Lobster,Lobster,True
+Jelly Fish,Jelly Fish,True
+Seal,Seal,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Jelly Fish,Jelly Fish,True
+Squid,Fish,False
+Fish,Puffers,False
+Puffers,Eel,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Sea Urchins,Sea Urchins,True
+Corals,Corals,True
+Nudibranchs,Shrimp,False
+Jelly Fish,Jelly Fish,True
+Seal,Seal,True
+Jelly Fish,Jelly Fish,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Penguin,Penguin,True
+Squid,Eel,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Puffers,Puffers,True
+Clams,Clams,True
+Jelly Fish,Jelly Fish,True
+Octopus,Clams,False
+Crabs,Crabs,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Shrimp,Shrimp,True
+Dolphin,Whale,False
+Nudibranchs,Nudibranchs,True
+Otter,Otter,True
+Octopus,Eel,False
+Otter,Otter,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Jelly Fish,Jelly Fish,True
+Sea Rays,Sea Rays,True
+Sea Urchins,Sea Urchins,True
+Penguin,Penguin,True
+Fish,Corals,False
+Eel,Nudibranchs,False
+Dolphin,Seal,False
+Whale,Whale,True
+Eel,Squid,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Jelly Fish,Whale,False
+Jelly Fish,Jelly Fish,True
+Fish,Puffers,False
+Corals,Clams,False
+Sea Urchins,Sea Urchins,True
+Fish,Penguin,False
+Penguin,Dolphin,False
+Dolphin,Dolphin,True
+Jelly Fish,Jelly Fish,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Squid,Eel,False
+Penguin,Penguin,True
+Corals,Clams,False
+Jelly Fish,Corals,False
+Dolphin,Dolphin,True
+Sea Rays,Squid,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Jelly Fish,Jelly Fish,True
+Sharks,Sharks,True
+Sea Urchins,Sea Urchins,True
+Lobster,Lobster,True
+Starfish,Starfish,True
+Fish,Corals,False
+Otter,Otter,True
+Eel,Turtle_Tortoise,False
+Otter,Otter,True
+Clams,Eel,False
+Jelly Fish,Jelly Fish,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Crabs,Crabs,True
+Fish,Squid,False
+Whale,Penguin,False
+Seal,Seal,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Dolphin,Dolphin,True
+Clams,Clams,True
+Octopus,Squid,False
+Otter,Otter,True
+Nudibranchs,Nudibranchs,True
+Jelly Fish,Jelly Fish,True
+Starfish,Starfish,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Corals,False
+Whale,Whale,True
+Penguin,Penguin,True
+Fish,Sharks,False
+Crabs,Crabs,True
+Dolphin,Dolphin,True
+Turtle_Tortoise,Crabs,False
+Dolphin,Dolphin,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sharks,Whale,False
+Nudibranchs,Nudibranchs,True
+Puffers,Eel,False
+Clams,Lobster,False
+Sharks,Dolphin,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Fish,Puffers,False
+Otter,Otter,True
+Octopus,Eel,False
+Dolphin,Dolphin,True
+Dolphin,Dolphin,True
+Sea Rays,Squid,False
+Corals,Lobster,False
+Dolphin,Seahorse,False
+Crabs,Crabs,True
+Clams,Octopus,False
+Seahorse,Seahorse,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Corals,Corals,True
+Seahorse,Seahorse,True
+Sharks,Sharks,True
+Squid,Eel,False
+Jelly Fish,Jelly Fish,True
+Corals,Corals,True
+Otter,Otter,True
+Penguin,Penguin,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Jelly Fish,Jelly Fish,True
+Otter,Otter,True
+Dolphin,Dolphin,True
+Crabs,Crabs,True
+Lobster,Lobster,True
+Seahorse,Seahorse,True
+Octopus,Corals,False
+Seal,Seal,True
+Jelly Fish,Jelly Fish,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Nudibranchs,Nudibranchs,True
+Sea Urchins,Sea Urchins,True
+Octopus,Octopus,True
+Fish,Eel,False
+Whale,Otter,False
+Whale,Dolphin,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Jelly Fish,Jelly Fish,True
+Whale,Dolphin,False
+Sharks,Sharks,True
+Sea Rays,Sea Rays,True
+Corals,Clams,False
+Whale,Penguin,False
+Whale,Whale,True
+Octopus,Puffers,False
+Shrimp,Shrimp,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Lobster,Lobster,True
+Sea Rays,Seahorse,False
+Lobster,Lobster,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Dolphin,Dolphin,True
+Puffers,Eel,False
+Nudibranchs,Puffers,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sea Rays,Clams,False
+Sea Rays,Eel,False
+Penguin,Penguin,True
+Whale,Whale,True
+Whale,Sharks,False
+Eel,Octopus,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Eel,Nudibranchs,False
+Clams,Corals,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Otter,Otter,True
+Nudibranchs,Nudibranchs,True
+Jelly Fish,Jelly Fish,True
+Sea Rays,Sharks,False
+Whale,Penguin,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Eel,False
+Seahorse,Lobster,False
+Starfish,Starfish,True
+Shrimp,Nudibranchs,False
+Puffers,Puffers,True
+Octopus,Nudibranchs,False
+Nudibranchs,Nudibranchs,True
+Shrimp,Clams,False
+Seahorse,Seahorse,True
+Eel,Eel,True
+Penguin,Penguin,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Squid,Squid,True
+Jelly Fish,Jelly Fish,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Shrimp,Starfish,False
+Starfish,Starfish,True
+Octopus,Eel,False
+Jelly Fish,Jelly Fish,True
+Whale,Sharks,False
+Puffers,Jelly Fish,False
+Sea Rays,Sharks,False
+Seal,Seal,True
+Nudibranchs,Nudibranchs,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Puffers,Puffers,True
+Otter,Otter,True
+Starfish,Starfish,True
+Eel,Corals,False
+Seal,Seal,True
+Seahorse,Seahorse,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Fish,Sea Rays,False
+Seahorse,Seahorse,True
+Corals,Corals,True
+Jelly Fish,Jelly Fish,True
+Eel,Eel,True
+Clams,Clams,True
+Whale,Whale,True
+Sharks,Sharks,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Squid,Corals,False
+Whale,Dolphin,False
+Crabs,Crabs,True
+Jelly Fish,Jelly Fish,True
+Lobster,Lobster,True
+Squid,Squid,True
+Octopus,Octopus,True
+Sea Rays,Sharks,False
+Sea Rays,Penguin,False
+Whale,Dolphin,False
+Penguin,Dolphin,False
+Seahorse,Seahorse,True
+Fish,Corals,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Dolphin,Dolphin,True
+Jelly Fish,Jelly Fish,True
+Dolphin,Dolphin,True
+Eel,Eel,True
+Eel,Eel,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Nudibranchs,Eel,False
+Seal,Seal,True
+Sea Urchins,Sea Urchins,True
+Starfish,Starfish,True
+Lobster,Lobster,True
+Whale,Whale,True
+Seal,Whale,False
+Sea Rays,Sea Rays,True
+Sea Rays,Sea Rays,True
+Squid,Squid,True
+Seal,Penguin,False
+Octopus,Octopus,True
+Seahorse,Squid,False
+Sea Urchins,Sea Urchins,True
+Jelly Fish,Jelly Fish,True
+Starfish,Starfish,True
+Lobster,Shrimp,False
+Penguin,Penguin,True
+Corals,Starfish,False
+Starfish,Starfish,True
+Sea Urchins,Sea Urchins,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Otter,Otter,True
+Seahorse,Seahorse,True
+Starfish,Starfish,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sea Rays,Sharks,False
+Sharks,Sharks,True
+Dolphin,Dolphin,True
+Sea Urchins,Sea Urchins,True
+Lobster,Eel,False
+Starfish,Starfish,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Dolphin,Penguin,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Crabs,Lobster,False
+Otter,Otter,True
+Jelly Fish,Squid,False
+Jelly Fish,Jelly Fish,True
+Jelly Fish,Jelly Fish,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Puffers,Puffers,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Crabs,Crabs,True
+Seahorse,Seahorse,True
+Jelly Fish,Jelly Fish,True
+Shrimp,Lobster,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Puffers,Puffers,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sea Urchins,Sea Urchins,True
+Dolphin,Dolphin,True
+Fish,Puffers,False
+Squid,Eel,False
+Otter,Otter,True
+Squid,Puffers,False
+Penguin,Seal,False
+Dolphin,Dolphin,True
+Crabs,Crabs,True
+Penguin,Penguin,True
+Shrimp,Nudibranchs,False
+Crabs,Crabs,True
+Puffers,Fish,False
+Dolphin,Dolphin,True
+Sharks,Dolphin,False
+Crabs,Crabs,True
+Eel,Octopus,False
+Whale,Seal,False
+Seal,Seal,True
+Sharks,Sharks,True
+Otter,Otter,True
+Shrimp,Nudibranchs,False
+Starfish,Starfish,True
+Penguin,Penguin,True
+Dolphin,Dolphin,True
+Sea Urchins,Sea Urchins,True
+Octopus,Sea Urchins,False
+Otter,Otter,True
+Jelly Fish,Jelly Fish,True
+Sea Rays,Sea Rays,True
+Nudibranchs,Nudibranchs,True
+Sharks,Puffers,False
+Sea Rays,Dolphin,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Otter,Otter,True
+Puffers,Eel,False
+Lobster,Lobster,True
+Squid,Puffers,False
+Jelly Fish,Jelly Fish,True
+Crabs,Crabs,True
+Sea Urchins,Sea Urchins,True
+Nudibranchs,Corals,False
+Whale,Dolphin,False
+Sharks,Dolphin,False
+Octopus,Octopus,True
+Corals,Corals,True
+Nudibranchs,Octopus,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sea Urchins,Sea Urchins,True
+Sea Urchins,Sea Urchins,True
+Turtle_Tortoise,Corals,False
+Octopus,Octopus,True
+Jelly Fish,Jelly Fish,True
+Sea Rays,Puffers,False
+Crabs,Crabs,True
+Dolphin,Dolphin,True
+Clams,Clams,True
+Shrimp,Shrimp,True
+Sea Rays,Squid,False
+Jelly Fish,Jelly Fish,True
+Seahorse,Seahorse,True
+Lobster,Lobster,True
+Eel,Puffers,False
+Sea Urchins,Sea Urchins,True
+Seal,Dolphin,False
+Shrimp,Clams,False
+Fish,Nudibranchs,False
+Dolphin,Dolphin,True
+Whale,Sea Rays,False
+Penguin,Dolphin,False
+Jelly Fish,Jelly Fish,True
+Octopus,Clams,False
+Sharks,Sea Rays,False
+Starfish,Starfish,True
+Turtle_Tortoise,Seahorse,False
+Clams,Octopus,False
+Puffers,Puffers,True
+Jelly Fish,Fish,False
+Sea Rays,Sea Rays,True
+Sea Urchins,Sea Urchins,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Penguin,Penguin,True
+Octopus,Squid,False
+Jelly Fish,Whale,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Corals,Corals,True
+Octopus,Octopus,True
+Seahorse,Seahorse,True
+Dolphin,Dolphin,True
+Sea Rays,Sharks,False
+Corals,Clams,False
+Dolphin,Dolphin,True
+Sea Urchins,Sea Urchins,True
+Sharks,Sea Rays,False
+Crabs,Crabs,True
+Sea Urchins,Otter,False
+Lobster,Nudibranchs,False
+Squid,Squid,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Crabs,Crabs,True
+Jelly Fish,Jelly Fish,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Fish,Corals,False
+Seal,Seal,True
+Eel,Eel,True
+Jelly Fish,Jelly Fish,True
+Penguin,Penguin,True
+Whale,Seal,False
+Nudibranchs,Shrimp,False
+Jelly Fish,Jelly Fish,True
+Puffers,Eel,False
+Puffers,Puffers,True
+Dolphin,Dolphin,True
+Jelly Fish,Jelly Fish,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Clams,Clams,True
+Otter,Otter,True
+Sea Rays,Squid,False
+Starfish,Starfish,True
+Clams,Corals,False
+Clams,Clams,True
+Starfish,Starfish,True
+Squid,Squid,True
+Sharks,Turtle_Tortoise,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Otter,Otter,True
+Penguin,Penguin,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Puffers,Eel,False
+Starfish,Starfish,True
+Octopus,Seahorse,False
+Shrimp,Nudibranchs,False
+Sea Urchins,Sea Urchins,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Nudibranchs,Shrimp,False
+Crabs,Crabs,True
+Eel,Eel,True
+Shrimp,Shrimp,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Jelly Fish,Jelly Fish,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Crabs,Crabs,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Nudibranchs,Eel,False
+Puffers,Corals,False
+Eel,Eel,True
+Otter,Otter,True
+Seahorse,Seahorse,True
+Corals,Corals,True
+Squid,Puffers,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sharks,Sharks,True
+Shrimp,Clams,False
+Octopus,Eel,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Octopus,Clams,False
+Starfish,Starfish,True
+Sea Rays,Fish,False
+Otter,Otter,True
+Jelly Fish,Jelly Fish,True
+Puffers,Puffers,True
+Dolphin,Dolphin,True
+Seal,Dolphin,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Dolphin,Dolphin,True
+Shrimp,Lobster,False
+Clams,Clams,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Clams,Clams,True
+Sharks,Sharks,True
+Starfish,Starfish,True
+Lobster,Lobster,True
+Corals,Shrimp,False
+Starfish,Starfish,True
+Eel,Penguin,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Corals,Corals,True
+Dolphin,Dolphin,True
+Whale,Whale,True
+Jelly Fish,Jelly Fish,True
+Corals,Corals,True
+Dolphin,Dolphin,True
+Lobster,Lobster,True
+Seal,Seal,True
+Lobster,Seahorse,False
+Eel,Eel,True
+Turtle_Tortoise,Crabs,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Puffers,Puffers,True
+Whale,Whale,True
+Lobster,Lobster,True
+Fish,Sea Rays,False
+Lobster,Lobster,True
+Seal,Seal,True
+Sea Rays,Sea Rays,True
+Shrimp,Seahorse,False
+Penguin,Sea Rays,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Jelly Fish,Jelly Fish,True
+Dolphin,Dolphin,True
+Seahorse,Seahorse,True
+Shrimp,Shrimp,True
+Starfish,Starfish,True
+Jelly Fish,Jelly Fish,True
+Starfish,Starfish,True
+Sea Urchins,Sea Urchins,True
+Seal,Whale,False
+Otter,Otter,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Clams,Puffers,False
+Lobster,Lobster,True
+Lobster,Lobster,True
+Starfish,Starfish,True
+Clams,Nudibranchs,False
+Shrimp,Shrimp,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Octopus,Octopus,True
+Corals,Corals,True
+Crabs,Crabs,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Dolphin,Dolphin,True
+Octopus,Eel,False
+Squid,Squid,True
+Lobster,Lobster,True
+Fish,Fish,True
+Fish,Eel,False
+Jelly Fish,Jelly Fish,True
+Jelly Fish,Jelly Fish,True
+Lobster,Lobster,True
+Dolphin,Dolphin,True
+Puffers,Sea Urchins,False
+Seal,Seal,True
+Starfish,Starfish,True
+Dolphin,Whale,False
+Jelly Fish,Jelly Fish,True
+Sea Urchins,Sea Urchins,True
+Shrimp,Eel,False
+Corals,Corals,True
+Starfish,Starfish,True
+Starfish,Starfish,True
+Eel,Eel,True
+Puffers,Puffers,True
+Sea Urchins,Sea Urchins,True
+Sea Rays,Penguin,False
+Dolphin,Dolphin,True
+Lobster,Corals,False
+Whale,Whale,True
+Squid,Penguin,False
+Otter,Otter,True
+Seahorse,Seahorse,True
+Nudibranchs,Nudibranchs,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Fish,Clams,False
+Corals,Corals,True
+Seahorse,Seahorse,True
+Shrimp,Shrimp,True
+Sharks,Dolphin,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Nudibranchs,Nudibranchs,True
+Otter,Otter,True
+Penguin,Penguin,True
+Jelly Fish,Jelly Fish,True
+Nudibranchs,Lobster,False
+Dolphin,Dolphin,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Penguin,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Eel,Eel,True
+Puffers,Eel,False
+Nudibranchs,Octopus,False
+Jelly Fish,Jelly Fish,True
+Seal,Seal,True
+Penguin,Dolphin,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Whale,Whale,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sharks,Sharks,True
+Whale,Whale,True
+Sea Rays,Corals,False
+Sea Rays,Sea Rays,True
+Penguin,Penguin,True
+Jelly Fish,Jelly Fish,True
+Jelly Fish,Jelly Fish,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sharks,Clams,False
+Octopus,Octopus,True
+Sea Rays,Sea Rays,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Eel,Octopus,False
+Octopus,Lobster,False
+Sea Rays,Penguin,False
+Corals,Nudibranchs,False
+Squid,Penguin,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Seahorse,Clams,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Jelly Fish,Jelly Fish,True
+Whale,Dolphin,False
+Sharks,Sharks,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Otter,Otter,True
+Dolphin,Dolphin,True
+Penguin,Penguin,True
+Seahorse,Seahorse,True
+Octopus,Starfish,False
+Sea Rays,Sea Rays,True
+Fish,Puffers,False
+Nudibranchs,Turtle_Tortoise,False
+Fish,Shrimp,False
+Penguin,Penguin,True
+Dolphin,Dolphin,True
+Corals,Corals,True
+Corals,Corals,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sea Urchins,Sea Urchins,True
+Sea Rays,Sea Rays,True
+Whale,Whale,True
+Sea Rays,Puffers,False
+Sharks,Sharks,True
+Seal,Seal,True
+Shrimp,Seahorse,False
+Seal,Seal,True
+Lobster,Lobster,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Squid,Squid,True
+Sea Urchins,Sea Urchins,True
+Sea Urchins,Sea Urchins,True
+Squid,Sea Rays,False
+Whale,Sharks,False
+Sharks,Sharks,True
+Penguin,Squid,False
+Whale,Seal,False
+Crabs,Crabs,True
+Turtle_Tortoise,Dolphin,False
+Otter,Otter,True
+Fish,Eel,False
+Penguin,Penguin,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sharks,Sharks,True
+Shrimp,Nudibranchs,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Shrimp,Shrimp,True
+Seal,Corals,False
+Clams,Fish,False
+Dolphin,Dolphin,True
+Sharks,Sharks,True
+Penguin,Penguin,True
+Whale,Dolphin,False
+Starfish,Starfish,True
+Sea Urchins,Sea Urchins,True
+Shrimp,Shrimp,True
+Dolphin,Dolphin,True
+Clams,Clams,True
+Sharks,Sharks,True
+Corals,Clams,False
+Sharks,Dolphin,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Sharks,Dolphin,False
+Dolphin,Dolphin,True
+Starfish,Starfish,True
+Octopus,Octopus,True
+Clams,Clams,True
+Dolphin,Dolphin,True
+Puffers,Puffers,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Dolphin,Dolphin,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Clams,Clams,True
+Shrimp,Lobster,False
+Sea Urchins,Sea Urchins,True
+Seal,Seal,True
+Puffers,Puffers,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sea Urchins,Sea Urchins,True
+Jelly Fish,Jelly Fish,True
+Fish,Fish,True
+Jelly Fish,Jelly Fish,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Crabs,Crabs,True
+Dolphin,Dolphin,True
+Corals,Corals,True
+Jelly Fish,Jelly Fish,True
+Otter,Otter,True
+Sea Rays,Octopus,False
+Sea Urchins,Sea Urchins,True
+Seal,Seal,True
+Jelly Fish,Jelly Fish,True
+Seal,Seal,True
+Lobster,Lobster,True
+Sharks,Sea Rays,False
+Squid,Squid,True
+Clams,Corals,False
+Penguin,Squid,False
+Clams,Octopus,False
+Eel,Clams,False
+Octopus,Seahorse,False
+Seal,Seal,True
+Sharks,Penguin,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Corals,Corals,True
+Otter,Otter,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Otter,Otter,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Seahorse,Seahorse,True
+Seal,Seal,True
+Shrimp,Eel,False
+Fish,Puffers,False
+Puffers,Corals,False
+Squid,Squid,True
+Crabs,Crabs,True
+Nudibranchs,Nudibranchs,True
+Shrimp,Nudibranchs,False
+Eel,Corals,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Fish,Sea Urchins,False
+Penguin,Sea Rays,False
+Dolphin,Dolphin,True
+Fish,Squid,False
+Starfish,Starfish,True
+Crabs,Crabs,True
+Crabs,Crabs,True
+Crabs,Crabs,True
+Sharks,Penguin,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Corals,Clams,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Squid,Eel,False
+Sea Rays,Lobster,False
+Sea Urchins,Sea Urchins,True
+Jelly Fish,Jelly Fish,True
+Puffers,Puffers,True
+Sharks,Sea Rays,False
+Corals,Octopus,False
+Eel,Eel,True
+Sea Urchins,Sea Urchins,True
+Shrimp,Shrimp,True
+Clams,Octopus,False
+Jelly Fish,Jelly Fish,True
+Sea Rays,Sea Rays,True
+Otter,Otter,True
+Sea Urchins,Jelly Fish,False
+Nudibranchs,Nudibranchs,True
+Otter,Otter,True
+Jelly Fish,Jelly Fish,True
+Squid,Nudibranchs,False
+Eel,Eel,True
+Starfish,Starfish,True
+Whale,Whale,True
+Eel,Eel,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sea Urchins,Turtle_Tortoise,False
+Sharks,Sharks,True
+Fish,Fish,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Sea Urchins,Sea Urchins,True
+Dolphin,Seal,False
+Dolphin,Dolphin,True
+Whale,Whale,True
+Crabs,Crabs,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Shrimp,Sea Rays,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Octopus,Clams,False
+Dolphin,Dolphin,True
+Sea Rays,Sea Rays,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Nudibranchs,Seahorse,False
+Sea Urchins,Sea Urchins,True
+Squid,Starfish,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Octopus,Lobster,False
+Eel,Nudibranchs,False
+Seahorse,Seahorse,True
+Otter,Otter,True
+Sharks,Penguin,False
+Crabs,Crabs,True
+Otter,Otter,True
+Starfish,Starfish,True
+Squid,Squid,True
+Seahorse,Seahorse,True
+Whale,Whale,True
+Clams,Clams,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Squid,Sea Rays,False
+Sharks,Sharks,True
+Turtle_Tortoise,Turtle_Tortoise,True
+Jelly Fish,Jelly Fish,True
+Turtle_Tortoise,Penguin,False
+Sea Rays,Octopus,False
+Clams,Lobster,False
+Turtle_Tortoise,Crabs,False
+Jelly Fish,Jelly Fish,True
+Sea Rays,Squid,False
+Turtle_Tortoise,Turtle_Tortoise,True
+Fish,Eel,False
+Dolphin,Dolphin,True
+Shrimp,Octopus,False
+Dolphin,Dolphin,True
