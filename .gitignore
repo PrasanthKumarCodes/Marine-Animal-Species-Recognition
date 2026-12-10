@@ -27,3 +27,5 @@ desktop.ini
 # Temporary files
 *.log
 *.tmp
+# Generated model evaluation outputs
+/outputs/
